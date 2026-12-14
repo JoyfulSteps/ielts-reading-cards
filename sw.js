@@ -1,5 +1,5 @@
-// Offline support. 3190ca2791 is filled in by build_site.py, so each build refreshes the cached files.
-const BUILD = "3190ca2791";
+// Offline support. e76d47b6af is filled in by build_site.py, so each build refreshes the cached files.
+const BUILD = "e76d47b6af";
 const APP_CACHE = "readingcards-app-" + BUILD;
 const APP_FILES = ["./", "index.html", "app.css", "app.js", "search.js", "data.js", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
 
